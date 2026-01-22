@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "LandPriceInfoApp": {
+      "commandName": "Project",
+      "commandLineArgs": "pricebatch output\r\n--priceType \"01\"\r\n--year 2024\r\n--quarter \"\"\r\n--area \"13\"\r\n--city \"\"\r\n--station \"\"\r\n--outDir \"D:\\Test\""
+    }
+  }
+}

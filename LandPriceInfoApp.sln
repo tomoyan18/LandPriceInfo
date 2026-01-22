@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LandPriceInfoApp", "LandPriceInfoApp\LandPriceInfoApp.csproj", "{87EC7096-2A74-4184-A17D-17F127BA3DEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{87EC7096-2A74-4184-A17D-17F127BA3DEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87EC7096-2A74-4184-A17D-17F127BA3DEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87EC7096-2A74-4184-A17D-17F127BA3DEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87EC7096-2A74-4184-A17D-17F127BA3DEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77BA92E6-03F2-49DB-A9B7-F0C2C7A151ED}
+	EndGlobalSection
+EndGlobal
